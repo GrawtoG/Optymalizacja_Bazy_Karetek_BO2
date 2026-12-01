@@ -3,7 +3,7 @@
 #### Projekt na BO2 optymalizacja położenia baz karetek
 
 ## Wstęp
-[Model matematyczny](docs/model-matematyczny.pdf)
+[Model opisowy i matematyczny](docs/docs/Optymalizacja_rozmieszczenia_baz_karetek.pdf)
 
 [Prezentacja tabu search](docs/Karpiak_Kiełbasa_Heczko_tabu_search-1.pdf)
 
